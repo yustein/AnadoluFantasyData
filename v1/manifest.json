@@ -1,0 +1,41 @@
+{
+  "competitionCode": "TR-SUPER-LIG",
+  "contentHash": "4423abb594970722c6e72c4f79bd142153124f2709828924f696d23cd76b812e",
+  "currentRound": 0,
+  "dataUpdatedAtUtc": "2026-07-04T15:10:00Z",
+  "displayName": "Süper Lig 2026/27",
+  "feedId": "anadolu-superlig-public",
+  "files": [
+    {
+      "kind": "TEAMS",
+      "path": "teams.json",
+      "sha256": "771ee97cf5a4df96e9d211743280e2117188b57bb535d9d8cbc491a1bb4982e4"
+    },
+    {
+      "kind": "PLAYERS",
+      "path": "players.json",
+      "sha256": "83fc17f15e979a88cb3fdd5caa48e5cf2ebc36bc943a97b47dc07c5e174a3949"
+    },
+    {
+      "kind": "FIXTURES",
+      "path": "fixtures.json",
+      "sha256": "4cb37cd3b3973fa439e2c63fd63dc96baecc48d3c9fa294f05c0b7b3ad51afdc"
+    },
+    {
+      "kind": "PLAYER_STATS",
+      "path": "player_stats_round_0.json",
+      "sha256": "81d57b15c25c427899e04818235805d11d866a254c9986d0cb2655af752ba4bf"
+    },
+    {
+      "kind": "NEWS",
+      "path": "news.json",
+      "sha256": "3c9bf7963a4cd56ffb0ac254fc2552d1dcc6feed219685ff2e12151d3d29b917"
+    }
+  ],
+  "generatedAtUtc": "2026-07-04T15:10:00Z",
+  "licenseNote": "Factual football data compiled from linked public sources; no crests, photos, kit art, copied articles, betting data, or paid-entry contest data.",
+  "schemaVersion": 1,
+  "seasonId": "2026-2027",
+  "snapshotVersion": "2026-07-04.1",
+  "sourceName": "Anadolu Fantasy public GitHub feed"
+}

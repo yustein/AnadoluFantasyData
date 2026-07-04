@@ -1,0 +1,156 @@
+{
+  "competitionCode": "TR-SUPER-LIG",
+  "schemaVersion": 1,
+  "seasonId": "2026-2027",
+  "source": {
+    "generatedAtUtc": "2026-07-04T15:10:00Z",
+    "name": "TFF spending limit notice and Transfermarkt league page",
+    "url": "https://www.tff.org/default.aspx?ftxtID=50891&pageID=687"
+  },
+  "teams": [
+    {
+      "city": "Istanbul",
+      "clubId": "galatasaray",
+      "displayName": "Galatasaray",
+      "isActive": true,
+      "providerClubId": "transfermarkt:141",
+      "shortName": "GS"
+    },
+    {
+      "city": "Istanbul",
+      "clubId": "fenerbahce",
+      "displayName": "Fenerbahçe",
+      "isActive": true,
+      "providerClubId": "transfermarkt:36",
+      "shortName": "FB"
+    },
+    {
+      "city": "Trabzon",
+      "clubId": "trabzonspor",
+      "displayName": "Trabzonspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:449",
+      "shortName": "TS"
+    },
+    {
+      "city": "Istanbul",
+      "clubId": "besiktas",
+      "displayName": "Beşiktaş",
+      "isActive": true,
+      "providerClubId": "transfermarkt:114",
+      "shortName": "BJK"
+    },
+    {
+      "city": "Istanbul",
+      "clubId": "basaksehir",
+      "displayName": "Başakşehir",
+      "isActive": true,
+      "providerClubId": "transfermarkt:6890",
+      "shortName": "IBFK"
+    },
+    {
+      "city": "Izmir",
+      "clubId": "goztepe",
+      "displayName": "Göztepe",
+      "isActive": true,
+      "providerClubId": "transfermarkt:1467",
+      "shortName": "GOZ"
+    },
+    {
+      "city": "Samsun",
+      "clubId": "samsunspor",
+      "displayName": "Samsunspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:152",
+      "shortName": "SAM"
+    },
+    {
+      "city": "Rize",
+      "clubId": "rizespor",
+      "displayName": "Çaykur Rizespor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:126",
+      "shortName": "RIZ"
+    },
+    {
+      "city": "Konya",
+      "clubId": "konyaspor",
+      "displayName": "Konyaspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:2293",
+      "shortName": "KON"
+    },
+    {
+      "city": "Kocaeli",
+      "clubId": "kocaelispor",
+      "displayName": "KOC",
+      "isActive": true,
+      "providerClubId": "transfermarkt:120",
+      "shortName": "Kocaelispor"
+    },
+    {
+      "city": "Alanya",
+      "clubId": "alanyaspor",
+      "displayName": "Alanyaspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:11282",
+      "shortName": "ALA"
+    },
+    {
+      "city": "Gaziantep",
+      "clubId": "gaziantep",
+      "displayName": "Gaziantep FK",
+      "isActive": true,
+      "providerClubId": "transfermarkt:2832",
+      "shortName": "GFK"
+    },
+    {
+      "city": "Istanbul",
+      "clubId": "kasimpasa",
+      "displayName": "Kasımpaşa",
+      "isActive": true,
+      "providerClubId": "transfermarkt:10484",
+      "shortName": "KAS"
+    },
+    {
+      "city": "Ankara",
+      "clubId": "genclerbirligi",
+      "displayName": "Gençlerbirliği",
+      "isActive": true,
+      "providerClubId": "transfermarkt:820",
+      "shortName": "GEN"
+    },
+    {
+      "city": "Istanbul",
+      "clubId": "eyupspor",
+      "displayName": "Eyüpspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:7160",
+      "shortName": "EYP"
+    },
+    {
+      "city": "Erzurum",
+      "clubId": "erzurumspor",
+      "displayName": "Erzurumspor FK",
+      "isActive": true,
+      "providerClubId": "transfermarkt:39722",
+      "shortName": "ERZ"
+    },
+    {
+      "city": "Diyarbakır",
+      "clubId": "amedspor",
+      "displayName": "Amedspor",
+      "isActive": true,
+      "providerClubId": "transfermarkt:12382",
+      "shortName": "AME"
+    },
+    {
+      "city": "Çorum",
+      "clubId": "corumfk",
+      "displayName": "Çorum FK",
+      "isActive": true,
+      "providerClubId": "transfermarkt:37951",
+      "shortName": "COR"
+    }
+  ]
+}

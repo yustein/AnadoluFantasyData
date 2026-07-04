@@ -1,0 +1,32 @@
+name: Refresh roster feed
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/refresh_transfermarkt_rosters.py
+      - run: python3 scripts/rebuild_manifest_hashes.py
+      - run: python3 scripts/validate_feed.py
+      - name: Commit updated feed
+        run: |
+          if git diff --quiet; then
+            echo "No feed changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add v1
+          git commit -m "Refresh roster feed"
+          git push

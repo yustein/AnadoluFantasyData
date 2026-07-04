@@ -1,0 +1,45 @@
+{
+  "items": [
+    {
+      "category": "LEAGUE",
+      "clubIds": [],
+      "newsId": "2026-07-04-season-calendar",
+      "publishedAtUtc": "2026-05-12T09:00:00Z",
+      "sourceName": "TFF",
+      "sourceUrl": "https://www.tff.org/default.aspx?ftxtID=50517&pageID=687",
+      "summary": "TFF announced the 2026-27 Süper Lig season window, with opening matches planned for 14-17 August 2026 and the season ending on 23 May 2027.",
+      "title": "2026-27 Süper Lig calendar window is set"
+    },
+    {
+      "category": "DATA",
+      "clubIds": [
+        "erzurumspor",
+        "amedspor",
+        "corumfk"
+      ],
+      "newsId": "2026-07-04-current-club-field",
+      "publishedAtUtc": "2026-07-04T15:10:00Z",
+      "sourceName": "TFF / Transfermarkt / Wikipedia cross-check",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_S%C3%BCper_Lig",
+      "summary": "The feed now carries the 2026-27 club field, including promoted Erzurumspor FK, Amedspor, and Çorum FK, with no crests or kit artwork packaged in the app.",
+      "title": "Current 18-club Süper Lig field added to the feed"
+    },
+    {
+      "category": "TRANSFER",
+      "clubIds": [],
+      "newsId": "2026-07-04-roster-snapshot",
+      "publishedAtUtc": "2026-07-04T15:10:00Z",
+      "sourceName": "Anadolu Fantasy Data",
+      "sourceUrl": "https://www.transfermarkt.us/super-lig/startseite/wettbewerb/TR1",
+      "summary": "The player pool has moved from fictional demo names to current 2026-27 roster names. Future transfers can be reflected by updating the public GitHub data repo.",
+      "title": "Preseason roster snapshot is live"
+    }
+  ],
+  "schemaVersion": 1,
+  "seasonId": "2026-2027",
+  "source": {
+    "generatedAtUtc": "2026-07-04T15:10:00Z",
+    "name": "Anadolu Fantasy public news feed",
+    "url": "https://github.com/yustein/AnadoluFantasyData"
+  }
+}
